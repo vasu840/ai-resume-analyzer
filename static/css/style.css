@@ -1,0 +1,26 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f6f9;
+}
+
+.navbar {
+    background-color: #1e293b;
+}
+
+.card {
+    border-radius: 14px;
+}
+
+.btn-primary {
+    background-color: #4f46e5;
+    border: none;
+    border-radius: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+}
+
+.btn-outline-primary {
+    border-radius: 10px;
+}
